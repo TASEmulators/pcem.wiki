@@ -1,3 +1,23 @@
-PCem MSYS2 build guide (with wxWidgets)
+# Linux
+
+Build
+
+```
+sudo apt-get -y install libwxbase3.0-dev libwxgtk3.0-gtk3-dev wx-common libsdl2-dev libopenal-dev autoconf
+git clone https://github.com/TASVideos/pcem.git
+cd pcem
+git checkout v17_13f53a2
+./configure --enable-release-build
+autoreconf
+make
+```
+
+Package
+
+```
+sudo dpkg-buildpackage -us -uc -b
+```
+
+# MSYS2
 
 https://pcem-emulator.co.uk/phpBB3/viewtopic.php?t=845
