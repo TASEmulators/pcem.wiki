@@ -20,4 +20,4 @@ sudo dpkg-buildpackage -us -uc -b
 
 # MSYS2
 
-https://pcem-emulator.co.uk/phpBB3/viewtopic.php?t=845
+https://web.archive.org/web/20190806050146/https://pcem-emulator.co.uk/phpBB3/viewtopic.php?t=845
