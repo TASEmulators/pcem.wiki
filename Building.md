@@ -22,7 +22,7 @@ VSCode
 
 - Install Extension `Autotools Integration`
 - Bootstrap
-- Run `debug pcem`
+- Run `debug`
 
 # MSYS2
 
