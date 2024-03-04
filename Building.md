@@ -12,7 +12,7 @@ autoreconf
 make
 ```
 
-Package
+Package (should not be in a shared VM folder)
 
 ```
 sudo dpkg-buildpackage -us -uc -b
