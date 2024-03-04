@@ -21,7 +21,8 @@ sudo dpkg-buildpackage -us -uc -b
 VSCode
 
 - Install Extension `Autotools Integration`
-- Bootstrap
+- Bootstrap (wait for `Default` config to process)
+- Terminal - Run Task - `build`
 - Run `debug`
 
 # MSYS2
