@@ -7,8 +7,8 @@ sudo apt-get -y install libwxbase3.0-dev libwxgtk3.0-gtk3-dev wx-common libsdl2-
 git clone https://github.com/TASVideos/pcem.git
 cd pcem
 git checkout v17_13f53a2
-./configure --enable-release-build
 autoreconf
+./configure --enable-release-build
 make
 ```
 
