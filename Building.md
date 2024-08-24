@@ -6,7 +6,7 @@ Build
 sudo apt-get -y install libwxbase3.0-dev libwxgtk3.0-gtk3-dev wx-common libsdl2-dev libopenal-dev autoconf dpkg-dev debhelper
 git clone https://github.com/TASVideos/pcem.git
 cd pcem
-git checkout v17_13f53a2
+git checkout tags/17+st-1 -b 17+st-1-branch
 autoreconf -i
 ./configure --enable-release-build
 make
