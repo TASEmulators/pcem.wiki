@@ -18,13 +18,6 @@ Package (should not be in a shared VM folder)
 sudo dpkg-buildpackage -us -uc -b
 ```
 
-VSCode
-
-- Install Extension `Autotools Integration`
-- Bootstrap (wait for `Default` config to process)
-- Terminal - Run Task - `build`
-- Run `debug`
-
 # MSYS2
 
 https://web.archive.org/web/20190806050146/https://pcem-emulator.co.uk/phpBB3/viewtopic.php?t=845
