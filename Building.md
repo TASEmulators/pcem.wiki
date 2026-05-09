@@ -9,7 +9,7 @@ cd pcem
 git checkout tags/17+st-1 -b 17+st-1-branch
 autoreconf -i
 ./configure --enable-release-build
-make
+make -j4
 ```
 
 Package (should not be in a shared VM folder)
